@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body><div class="pag-all">
+    <main class="login-page">
+
+       <h1 class="login-title">SEJA BEM-VINDO</h1>
+
+        <form action="/" method="POST">
+        <div class="inputs-row">    
+            <div class = "input-user" >
+                <label for="user">Usuário</label><br>
+                <input type="text" id="user" name="user" placeholder="Usuario">
+            </div>
+
+            <div class = "input-pass" >
+                <label for="pass">Senha</label><br>
+                <input type="password" id="pass" name="pass" placeholder="Senha">
+            </div>
+            </div>
+            <br>
+
+            <input class="login-button" type="submit" value="Entrar">
+
+        </form>
+
+        <a class="create-button" href="/create_account">
+            <button type="button">Criar nova Conta</button>
+        </a>
+
+    </main>
+</div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

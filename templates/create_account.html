@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="register-page">
+
+    <main class="register-container">
+
+        <h1>Crie a sua Conta</h1>
+
+        <form action="/create_account" method="POST">
+
+            <div>
+                <label for="user">Nome</label><br>
+                <input type="text" id="user" name="user" placeholder="Nome Completo">
+            </div>
+
+            <div>
+                <label for="mail">Email</label><br>
+                <input type="text" id="mail" name="mail" placeholder="Email">
+            </div>
+
+            <div>
+                <label for="age">Idade</label><br>
+                <input type="text" id="age" name="age" placeholder="Idade">
+            </div>
+
+            <div>
+                <label for="pass">Senha</label><br>
+                <input type="password" id="pass" name="pass" placeholder="Senha">
+            </div>
+
+            <button type="submit">Criar Conta</button>
+
+        </form>
+
+        <a href="/">Volta para Login</a>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
